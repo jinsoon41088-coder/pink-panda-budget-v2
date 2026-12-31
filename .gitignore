@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+data/
+backups/
+*.csv
+*.jsonl
+*.zip
+.env
+.vscode/
